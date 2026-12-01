@@ -160,9 +160,7 @@ const ShowDetailPage = () => {
       )}
 
       <Text style={styles.sectionTitle}>Summary</Text>
-      <Text style={styles.summary}>
-        {summary || "No summary available."}
-      </Text>
+      <Text style={styles.summary}>{summary || "No summary available."}</Text>
 
       <Text style={styles.sectionTitle}>Info</Text>
       {info
